@@ -18,8 +18,9 @@ function capitalize(str) {
  * @returns {boolean}
  */
 function isValidEmail(email) {
-  // TODO: Implement email validation using a regular expression
-  return false;
+  if (typeof email !== "string") return false;
+  const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9]([a-zA-Z0-9-]*[a-zA-Z0-9])?(\.[a-zA-Z]{2,})+$/;
+  return emailRegex.test(email);
 }
 
 /**
